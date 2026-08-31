@@ -1,0 +1,6 @@
+{
+  "name": "Solaris Telemetry Console",
+  "description": "Interactive interplanetary solar system cartography, planetary unique phenomena, and historical space exploration missions database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
